@@ -1,0 +1,47 @@
+.loader-container{
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+padding:80px;
+
+}
+
+.loader{
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+border:6px solid #ddd;
+
+border-top:6px solid #2563eb;
+
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+.loader-container p{
+
+margin-top:20px;
+
+font-weight:600;
+
+}

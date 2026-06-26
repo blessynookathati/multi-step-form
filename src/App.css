@@ -1,0 +1,280 @@
+/* ===========================
+   GLOBAL CONTAINER
+=========================== */
+
+.container {
+  width: 100%;
+  max-width: 850px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.4s ease;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+h2 {
+  margin-top: 35px;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #dddddd;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 35px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #4f46e5);
+  transition: width 0.4s ease;
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  transition: 0.3s;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* ===========================
+   ERROR
+=========================== */
+
+.error {
+  color: #ef4444;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.back {
+  background: #6b7280;
+}
+
+.back:hover {
+  background: #4b5563;
+}
+
+button:disabled {
+  background: #b5b5b5;
+  cursor: not-allowed;
+}
+
+/* ===========================
+   SUCCESS PAGE
+=========================== */
+
+.success {
+  text-align: center;
+}
+
+.success h1 {
+  color: #16a34a;
+  margin-top: 20px;
+}
+
+.success p {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #444;
+}
+
+/* ===========================
+   JSON BOX
+=========================== */
+
+.json-box {
+  background: #f5f7fb;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 25px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-x: auto;
+  color: #374151;
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 70px;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 6px solid #ddd;
+  border-top: 6px solid #2563eb;
+  animation: spin 1s linear infinite;
+}
+
+.loader-container p {
+  margin-top: 18px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===========================
+   START PAGE
+=========================== */
+
+.home-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+.home-card {
+  background: white;
+  padding: 60px;
+  border-radius: 25px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+  text-align: center;
+}
+
+.home-card h1 {
+  margin-bottom: 15px;
+}
+
+.home-card p {
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 25px;
+    margin: 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
